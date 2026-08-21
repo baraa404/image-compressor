@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "imgcompress"
+version = "1.1.0"
+description = "Compress images to WebP in place using cwebp"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Baraa Mabrok" }]
+keywords = ["webp", "image", "compress", "cli", "cwebp"]
+dependencies = ["Pillow>=10"]
+
+[project.urls]
+Homepage = "https://github.com/baraa404/imgcompress"
+Repository = "https://github.com/baraa404/imgcompress"
+
+[project.scripts]
+imgc = "imgcompress.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["imgcompress*"]
