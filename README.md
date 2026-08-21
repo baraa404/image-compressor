@@ -1,4 +1,4 @@
-# imgcompress
+# Image Compressor
 
 CLI that compresses images to **WebP** in place with Google’s `cwebp` — good defaults for screenshots, AI exports, and app assets.
 
@@ -36,8 +36,8 @@ brew install webp
 ## Install
 
 ```bash
-git clone https://github.com/baraa404/imgcompress.git
-cd imgcompress
+git clone https://github.com/baraa404/image-compressor.git
+cd image-compressor
 pip install -e .
 ```
 
